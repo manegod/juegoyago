@@ -1,0 +1,3 @@
+- ### SIGUIENDO LA LISTA DE VIDEOS DE RyiSnow
+- https://www.youtube.com/playlist?list=PL_QPQmz5C6WUMB0xEMZosWbyQo_Kil0Fb
+- completados videos 1/10
